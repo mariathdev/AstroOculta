@@ -194,6 +194,24 @@ npm run publish:logs
 The tunnel sits behind a Compose **profile**: `npm run up` doesn't start it.
 Publishing is always an explicit command.
 
+### Starting with Windows
+
+Containers use `restart: unless-stopped`, so Docker brings them back on its
+own. What fails is earlier than that: while Docker Desktop is still starting
+its VM, nothing is there to restart anything.
+
+```powershell
+powershell -ExecutionPolicy Bypass -File infra\windows\registrar-tarefa.ps1
+```
+
+This registers a task that runs one minute after logon, waits for the engine
+to answer and brings the stack up. If it is already running, nothing happens.
+The log lives in `%LOCALAPPDATA%\astro-oculta-boot.log`.
+
+Also check that **Docker Desktop** is enabled under the Startup tab of Task
+Manager: registered but disabled, Windows skips it at boot and the site never
+comes up.
+
 ### Generating the assets
 
 ```bash
