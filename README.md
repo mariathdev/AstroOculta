@@ -1,17 +1,19 @@
-<div align="center">
+<h1 align="center">
+  <img src="docs/brand/banner.svg" width="100%" alt="Astro Oculta">
+</h1>
 
-<img src="docs/brand/banner.svg" alt="Astro Oculta: personality quiz with astrology and numerology" width="100%">
+<p align="center"><strong>A nine-question quiz that matches your choices to a zodiac sign.</strong></p>
 
-A personality quiz that never asks for your date of birth.
-Nine numerology questions, and at the end the sign that matches your choices.
+<p align="center">
+  <a href="#how-the-quiz-works">Quiz logic</a> ·
+  <a href="#the-screens">Screens</a> ·
+  <a href="#running-it">Local setup</a> ·
+  <a href="#configuration">Configuration</a>
+</p>
 
-[![License](https://img.shields.io/badge/license-all%20rights%20reserved-c9a86c)](LICENSE.md) ![Tests](https://img.shields.io/badge/tests-22%20passing-b393c6) ![Stack](https://img.shields.io/badge/Next.js%2015-React%2019-08050a) ![Routes](https://img.shields.io/badge/routes-19%20static-241228)
+Choose an answer for each question to reveal a sign. Explore the other signs by element or switch between the cosmic and lunar themes.
 
-[The screens](#the-screens) · [How it works](#how-the-quiz-works) · [Running it](#running-it) · [License](#license)
-
-</div>
-
----
+<a href="docs/screens/desktop.jpg"><img src="docs/screens/desktop.jpg" alt="Astro Oculta home with the illustrated black cat and quiz invitation" width="100%"></a>
 
 ## What it is
 
@@ -27,8 +29,6 @@ the URL and the link can be shared.
 <div align="center">
 <a href="docs/screens/result.jpg"><img src="docs/screens/result.jpg" alt="Quiz result showing Scorpio, a reading and the first sign score" width="100%"></a>
 </div>
-
----
 
 ## How the quiz works
 
@@ -63,11 +63,7 @@ it is the sum of the questions where the dominant sign was chosen, reduced to
 a single digit (45 → 9). It is the theosophical reduction actually used in
 numerology.
 
----
-
 ## The screens
-
-<a href="docs/screens/desktop.jpg"><img src="docs/screens/desktop.jpg" alt="Astro Oculta home with the illustrated black cat and quiz invitation" width="100%"></a>
 
 <table>
 <tr>
@@ -77,8 +73,6 @@ numerology.
 </table>
 
 The cosmic and lunar themes share the same layouts. The site saves the theme in `localStorage` and applies it before the first paint. [Earlier screen archive](docs/telas/).
-
----
 
 ## Under the hood
 
@@ -114,8 +108,6 @@ a server component.
 | **Caddy, not nginx** | Automatic HTTPS through built-in ACME (no certbot, no cron) and a ~40-line Caddyfile where `nginx.conf` would run past 100. |
 | **Cloudflare tunnel** | The connection goes out from the machine to the edge: no public IP, no open port, no certificate to manage. |
 | **`next/font`** | Fonts arrive preloaded and without layout shift, instead of Google Fonts' `@import`, which blocks the first paint. |
-
----
 
 ## Running it
 
@@ -188,8 +180,6 @@ npm run art     # brand illustrations: large PNG → WebP in two sizes
 npm run shots   # generate the wider gallery in docs/telas/ (requires a running site)
 ```
 
----
-
 ## Configuration
 
 No `.env` goes into the repository. The `.example` files are the template.
@@ -205,8 +195,6 @@ Without them the site comes up with example values and works just the same.
 That's what this repository shows, since the real phone number belongs to a
 person.
 
----
-
 ## Known gaps
 
 - **The contact form doesn't send.** It validates, gives feedback and stops
@@ -220,8 +208,6 @@ person.
   dependency of Next for image optimization. The suggested fix forces Next 16,
   a major break, and is left for a deliberate upgrade.
 
----
-
 ## License
 
 **© 2026 NerdResolve. All rights reserved.** See [LICENSE.md](LICENSE.md).
@@ -231,14 +217,4 @@ code may be read and studied; no license is granted to use, copy or
 redistribute it. The **Astro Oculta** brand and the original content belong to
 the owner.
 
----
-
-<div align="center">
-
-<img src="apps/frontend/public/brand/logo.webp" alt="" width="42">
-
-**Astro Oculta**, built by [Waguri](https://waguri.dev/)
-
-Want a site like this? [Contact Waguri](https://waguri.dev/).
-
-</div>
+<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
