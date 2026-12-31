@@ -1,6 +1,6 @@
 # License
 
-**© 2026 NerdResolve. All rights reserved.**
+**© 2026 Matheus Tavares Mariath Vianna. All rights reserved.**
 
 This repository is public for **technical review and portfolio
 purposes**. The code may be read, studied and quoted with attribution.
@@ -36,4 +36,4 @@ is part of the same work.
 ## Want something like this?
 
 This repository is a showcase. If you want a site like this for your
-business, talk to NerdResolve: **contact@nerdresolve.com**
+business, talk to Matheus Tavares Mariath Vianna: **contato@mariath.dev**
