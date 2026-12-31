@@ -1,0 +1,29 @@
+.credit {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 clamp(12px, 3vw, 32px) 12px;
+}
+
+.credit a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 4px;
+  color: #b4b4ba;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.credit svg { opacity: .72; }
+.credit a:hover .name,
+.credit a:focus-visible .name { text-decoration: underline; }
+.credit a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+:global([data-theme="lunar"]) .credit a { color: #56565c; }
+
+@media (max-width: 720px) {
+  .credit { justify-content: center; }
+  .credit a { min-height: 44px; }
+}

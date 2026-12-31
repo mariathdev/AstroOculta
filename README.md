@@ -7,7 +7,7 @@ Nine numerology questions, and at the end the sign that matches your choices.
 
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-c9a86c)](LICENSE.md) ![Tests](https://img.shields.io/badge/tests-22%20passing-b393c6) ![Stack](https://img.shields.io/badge/Next.js%2015-React%2019-08050a) ![Routes](https://img.shields.io/badge/routes-19%20static-241228)
 
-**[Visit the site](https://astrooculta.nerdresolve.com)** · [The screens](#the-screens) · [How it works](#how-the-quiz-works) · [Running it](#running-it) · [License](#license)
+[The screens](#the-screens) · [How it works](#how-the-quiz-works) · [Running it](#running-it) · [License](#license)
 
 </div>
 
@@ -25,7 +25,7 @@ a written reading. No login, no sign-up, no database: the result travels in
 the URL and the link can be shared.
 
 <div align="center">
-<img src="docs/telas/04-resultado-desktop.webp" alt="Quiz result screen" width="88%">
+<a href="docs/screens/result.jpg"><img src="docs/screens/result.jpg" alt="Quiz result showing Scorpio, a reading and the first sign score" width="100%"></a>
 </div>
 
 ---
@@ -67,48 +67,16 @@ numerology.
 
 ## The screens
 
-Two themes: **cosmic** (dark, the brand default) and **lunar** (light). The
-choice lives in `localStorage` and is applied by a synchronous script in the
-`<head>`, before the first paint, so the page doesn't flash.
+<a href="docs/screens/desktop.jpg"><img src="docs/screens/desktop.jpg" alt="Astro Oculta home with the illustrated black cat and quiz invitation" width="100%"></a>
 
 <table>
 <tr>
-<td width="50%"><a href="docs/telas/01-home-desktop.webp" title="see the full page"><img src="docs/telas/01-home-desktop-card.webp" alt="Home in the dark theme"></a><br><sub><b>Home</b> · cosmic theme, the brand default</sub></td>
-<td width="50%"><a href="docs/telas/02-home-claro-desktop.webp" title="see the full page"><img src="docs/telas/02-home-claro-desktop-card.webp" alt="Home in the light theme"></a><br><sub><b>Home</b> · lunar theme, the same screen</sub></td>
-</tr>
-<tr>
-<td><a href="docs/telas/03-quiz-desktop.webp" title="see the full page"><img src="docs/telas/03-quiz-desktop-card.webp" alt="Quiz opening screen"></a><br><sub><b>Quiz</b> · the name is optional</sub></td>
-<td><a href="docs/telas/04-resultado-desktop.webp" title="see the full page"><img src="docs/telas/04-resultado-desktop-card.webp" alt="Quiz result"></a><br><sub><b>Result</b> · percentages that add up to 100</sub></td>
-</tr>
-<tr>
-<td><a href="docs/telas/05-signos-desktop.webp" title="see the full page"><img src="docs/telas/05-signos-desktop-card.webp" alt="Catalogue of the twelve signs"></a><br><sub><b>Signs</b> · all twelve, filterable by element</sub></td>
-<td><a href="docs/telas/06-signo-desktop.webp" title="see the full page"><img src="docs/telas/06-signo-desktop-card.webp" alt="Single sign page"></a><br><sub><b>Sign</b> · twelve routes generated at build time</sub></td>
-</tr>
-<tr>
-<td><a href="docs/telas/07-numerologia-desktop.webp" title="see the full page"><img src="docs/telas/07-numerologia-desktop-card.webp" alt="Numerology page"></a><br><sub><b>Numerology</b> · the nine vibrations</sub></td>
-<td><a href="docs/telas/08-sobre-desktop.webp" title="see the full page"><img src="docs/telas/08-sobre-desktop-card.webp" alt="About page"></a><br><sub><b>About</b> · lunar theme</sub></td>
-</tr>
-<tr>
-<td><a href="docs/telas/09-blog-desktop.webp" title="see the full page"><img src="docs/telas/09-blog-desktop-card.webp" alt="Blog listing"></a><br><sub><b>Blog</b> · listing of the posts</sub></td>
-<td><a href="docs/telas/10-contato-desktop.webp" title="see the full page"><img src="docs/telas/10-contato-desktop-card.webp" alt="Contact page"></a><br><sub><b>Contact</b> · validated form</sub></td>
+<td width="78%" valign="top"><a href="docs/screens/detail.jpg"><img src="docs/screens/detail.jpg" alt="The twelve signs with filters for the four elements" width="100%"></a><br><sub>Browse signs by element</sub></td>
+<td width="22%" valign="top"><a href="docs/screens/mobile.jpg"><img src="docs/screens/mobile.jpg" alt="Mobile quiz invitation in the cosmic theme" width="100%"></a><br><sub>Mobile</sub></td>
 </tr>
 </table>
 
-### On mobile
-
-<table>
-<tr>
-<td width="25%"><a href="docs/telas/01-home-mobile.webp" title="see the full page"><img src="docs/telas/01-home-mobile-card.webp" alt="Home on mobile"></a><br><sub><b>Home</b></sub></td>
-<td width="25%"><a href="docs/telas/03-quiz-mobile.webp" title="see the full page"><img src="docs/telas/03-quiz-mobile-card.webp" alt="Quiz on mobile"></a><br><sub><b>Quiz</b></sub></td>
-<td width="25%"><a href="docs/telas/04-resultado-mobile.webp" title="see the full page"><img src="docs/telas/04-resultado-mobile-card.webp" alt="Result on mobile"></a><br><sub><b>Result</b></sub></td>
-<td width="25%"><a href="docs/telas/05-signos-mobile.webp" title="see the full page"><img src="docs/telas/05-signos-mobile-card.webp" alt="Signs on mobile"></a><br><sub><b>Signs</b></sub></td>
-</tr>
-</table>
-
-> These aren't mockups: it's the site running. `npm run shots` opens every
-> route in Chromium, at 1440×900 and 390×844, and saves two versions: the full
-> page and this crop of the top, all at the same aspect ratio so the grid
-> doesn't open up holes. **Click any image** to see the full page.
+The cosmic and lunar themes share the same layouts. The site saves the theme in `localStorage` and applies it before the first paint. [Earlier screen archive](docs/telas/).
 
 ---
 
@@ -129,7 +97,7 @@ apps/frontend/
     lib/quiz/               quiz tally: pure logic, tested
     styles/astro-oculta-ds/ design system, faithful copy (do not edit)
 infra/                      Dockerfile, compose, Caddyfile
-docs/telas/                 the screenshots in this README
+docs/screens/               current desktop and mobile screenshots
 ```
 
 The pages in `app/` only delegate; the screen itself lives in
@@ -217,7 +185,7 @@ comes up.
 ```bash
 npm run logo    # favicons, header icon and share image
 npm run art     # brand illustrations: large PNG → WebP in two sizes
-npm run shots   # the screenshots in this README (needs the site running)
+npm run shots   # generate the wider gallery in docs/telas/ (requires a running site)
 ```
 
 ---
@@ -269,8 +237,8 @@ the owner.
 
 <img src="apps/frontend/public/brand/logo.webp" alt="" width="42">
 
-**Astro Oculta**, built by [NerdResolve](https://nerdresolve.com)
+**Astro Oculta**, built by [Waguri](https://waguri.dev/)
 
-Want a site like this? **contact@nerdresolve.com**
+Want a site like this? [Contact Waguri](https://waguri.dev/).
 
 </div>

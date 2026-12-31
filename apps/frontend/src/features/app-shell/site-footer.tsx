@@ -1,10 +1,9 @@
 import Link from "next/link";
 
 import { BrandLogo } from "@/components/brand/brand-logo.tsx";
-import { Glyph } from "@/components/ds";
 import { FOOTER_COLUMNS, FOOTER_LEGAL, FOOTER_TAGLINE } from "@/content/site.ts";
 
-import NerdResolveBadge from './NerdResolveBadge';
+import DeveloperCredit from './DeveloperCredit';
 /** Rodapé. Server component: não depende de rota nem de estado. */
 export function SiteFooter() {
   return (
@@ -43,14 +42,8 @@ export function SiteFooter() {
 
       <div className="ao-footer__legal">
         <span>{FOOTER_LEGAL}</span>
-        <span>
-          <Glyph name="moon" size={12} /> Desenvolvido por{" "}
-          <a className="footer__credit" href="https://nerdresolve.com" target="_blank" rel="noopener noreferrer">
-            NerdResolve
-          </a>
-        </span>
       </div>
-      <NerdResolveBadge />
+      <DeveloperCredit />
     </footer>
   );
 }
