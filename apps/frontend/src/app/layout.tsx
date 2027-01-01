@@ -1,3 +1,4 @@
+import { SITE_URL } from "../lib/site-url.ts";
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
   /* Base das URLs absolutas (Open Graph, canonical). Precisa bater com o
      domínio realmente servido, senão os previews de compartilhamento apontam
      para um host que não existe. */
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://astrooculta.nerdresolve.com"),
+  metadataBase: new URL(SITE_URL),
   openGraph: {
     type: "website",
     locale: "pt_BR",

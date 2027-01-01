@@ -10,7 +10,7 @@
 {
 	# Endereço para onde o Let's Encrypt manda aviso de expiração. Só é usado
 	# quando SITE_ADDRESS é um domínio de verdade.
-	email {$ACME_EMAIL:ola@nerdresolve.com}
+	email {$ACME_EMAIL:contato@waguri.dev}
 
 	# Menos ruído no log: uma linha por requisição, em JSON.
 	log {

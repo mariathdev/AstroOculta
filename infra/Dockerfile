@@ -19,8 +19,8 @@ RUN if [ -f package-lock.json ]; then npm ci; else npm install; fi
 FROM node:22-alpine AS builder
 WORKDIR /app
 
-COPY --from=deps /app/node_modules ./node_modules
-COPY --from=deps /app/apps/frontend/node_modules ./apps/frontend/node_modules
+# O npm pode concentrar todas as dependências na raiz do workspace.
+COPY --from=deps /app/ ./
 COPY . .
 
 ENV NEXT_TELEMETRY_DISABLED=1
@@ -32,6 +32,8 @@ ENV NEXT_TELEMETRY_DISABLED=1
 # O repositório é público e o telefone é de uma pessoa real. Sem estes valores
 # o site sobe com os exemplos de `src/content/site.ts` — funciona, só não
 # aponta para ninguém.
+ARG NEXT_PUBLIC_SITE_URL
+ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
 ARG NEXT_PUBLIC_SOCIAL_HANDLE
 ARG NEXT_PUBLIC_INSTAGRAM
 ARG NEXT_PUBLIC_TIKTOK

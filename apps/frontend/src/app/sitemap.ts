@@ -1,9 +1,7 @@
+import { SITE_URL } from "../lib/site-url.ts";
 import type { MetadataRoute } from "next";
 
 import { SIGNS } from "@/content/signs.ts";
-
-/* Mesmo default do metadataBase em layout.tsx — ver nota lá. */
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://astrooculta.nerdresolve.com";
 
 /**
  * Sitemap. O `robots.ts` aponta para cá, então sem este arquivo o buscador
