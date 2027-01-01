@@ -5,6 +5,8 @@
 <p align="center"><strong>A nine-question quiz that matches your choices to a zodiac sign.</strong></p>
 
 <p align="center">
+  <a href="https://astrooculta.waguri.dev/">Interactive demo</a> ·
+  <a href="https://astrooculta.com/">Official site</a> ·
   <a href="#how-the-quiz-works">Quiz logic</a> ·
   <a href="#the-screens">Screens</a> ·
   <a href="#running-it">Local setup</a> ·
@@ -13,7 +15,11 @@
 
 Choose an answer for each question to reveal a sign. Explore the other signs by element or switch between the cosmic and lunar themes.
 
-<a href="docs/screens/desktop.jpg"><img src="docs/screens/desktop.jpg" alt="Astro Oculta home with the illustrated black cat and quiz invitation" width="100%"></a>
+| [Version 1 · Quiz](https://astrooculta.waguri.dev/v1/) | [Version 2 · Portal](https://astrooculta.waguri.dev/v2/) |
+| :--- | :--- |
+| [![Moonlit and the original quiz](docs/screens/v1.jpg)](https://astrooculta.waguri.dev/v1/) | [![The illustrated portal with sign of the day](docs/screens/v2.jpg)](https://astrooculta.waguri.dev/v2/) |
+
+This repository contains the first version. Use the demo toolbar to switch editions, or [start the original quiz](https://astrooculta.waguri.dev/v1/quiz/) and compare the [portal experience](https://astrooculta.waguri.dev/v2/quiz/).
 
 ## What it is
 
@@ -210,11 +216,11 @@ person.
 
 ## License
 
-**© 2026 NerdResolve. All rights reserved.** See [LICENSE.md](LICENSE.md).
+**© 2026 Matheus Tavares Mariath Vianna. All rights reserved.** See [LICENSE.md](LICENSE.md).
 
 The repository is public for technical review and portfolio purposes. The
 code may be read and studied; no license is granted to use, copy or
 redistribute it. The **Astro Oculta** brand and the original content belong to
 the owner.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="docs/brand/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
